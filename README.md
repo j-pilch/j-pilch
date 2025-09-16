@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm a long-time C programmer on various Unix systems. I mainly do networking applications at the back-end of embedded systems.  
+
+I have worked a lot with Perl in the olden days, quite a bit of Korn shell, and a very little bit of early Python 2.  
+
+I'm hoping to learn modern Python, Go, and containerization on top of OpenShift.  
+
 <!--
 **j-pilch/j-pilch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
